@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">30分钟流汗模式</string>
+
+    <string name="title_mode">30 分钟流汗模式</string>
+    <string name="label_boxing">搏击操</string>
+    <string name="label_gym">自由体操</string>
+    <string name="label_latin">拉丁舞</string>
+    <string name="action_start">开始</string>
+
+    <string name="player_total_time">总运动时长</string>
+    <string name="player_done_time">已运动时长</string>
+    <string name="player_calculating">计算中…</string>
+    <string name="player_hint_keys">确认键：暂停/继续  返回键：退出  左右键：全局快进/快退</string>
+
+    <string name="exit_title">退出确认</string>
+    <string name="exit_message">确定要退出本次运动吗？</string>
+    <string name="exit_continue">继续运动</string>
+    <string name="exit_quit">退出到首页</string>
+
+    <string name="summary_title">本次运动完成情况</string>
+    <string name="summary_planned">本次计划时长</string>
+    <string name="summary_actual">实际完成</string>
+    <string name="summary_encourage">太棒了！下次继续加油。</string>
+
+    <string name="missing_title">未检测到完整的视频库</string>
+    <string name="missing_subtitle">请把视频按规范放到以下目录</string>
+    <string name="missing_cannot_start">缺失视频时无法开始</string>
+</resources>
+
